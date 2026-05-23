@@ -1,0 +1,1 @@
+# Obsidian Market Releases\n\nInstaladores e atualizações do Obsidian Market.
